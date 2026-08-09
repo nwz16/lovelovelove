@@ -1,0 +1,436 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>A Little Question For You 💗</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <main class="app">
+
+
+        <!-- ==========================================
+             SCREEN 1
+             ========================================== -->
+
+        <section
+            id="love-screen"
+            class="screen active"
+        >
+
+            <div class="card">
+
+                <div class="heart-icon">
+                    ♡
+                </div>
+
+                <h1>
+                    Do you love me?
+                </h1>
+
+                <p class="subtitle">
+                    Please choose carefully... 💗
+                </p>
+
+
+                <div class="button-container">
+
+                    <button
+                        id="yes-button"
+                        class="main-button yes-button"
+                        type="button"
+                    >
+                        YES 💗
+                    </button>
+
+
+                    <button
+                        id="no-button"
+                        class="main-button no-button"
+                        type="button"
+                    >
+                        NO 💔
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+             SCREEN 2
+             ========================================== -->
+
+        <section
+            id="amount-screen"
+            class="screen"
+        >
+
+            <div class="card">
+
+                <div class="heart-icon">
+                    ♡
+                </div>
+
+                <h1>
+                    How much do you love me?
+                </h1>
+
+                <p class="subtitle">
+                    Be honest... I am definitely not judging. 👀
+                </p>
+
+
+                <div class="love-options">
+
+
+                    <button
+                        class="love-option"
+                        type="button"
+                    >
+                        A little 🤏
+                    </button>
+
+
+                    <button
+                        class="love-option"
+                        type="button"
+                    >
+                        A lot 💗
+                    </button>
+
+
+                    <button
+                        class="love-option"
+                        type="button"
+                    >
+                        More than words can say 💕
+                    </button>
+
+
+                    <button
+                        class="love-option"
+                        type="button"
+                    >
+                        To the moon and back 🌙
+                    </button>
+
+
+                    <button
+                        class="love-option"
+                        type="button"
+                    >
+                        An unreasonable amount 🥹
+                    </button>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+             SCREEN 3
+             ========================================== -->
+
+        <section
+            id="message-screen"
+            class="screen"
+        >
+
+            <div class="card message-card">
+
+                <div class="big-heart">
+                    ♥
+                </div>
+
+                <h1>
+                    I love you so much too! 💗
+                </h1>
+
+                <p>
+                    But since you're already here...
+                    I have a few more questions for you.
+                </p>
+
+
+                <button
+                    id="continue-button"
+                    class="main-button"
+                    type="button"
+                >
+                    Continue 💌
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+             SCREEN 4
+             QUESTIONNAIRE
+             ========================================== -->
+
+        <section
+            id="form-screen"
+            class="screen"
+        >
+
+            <div class="card form-card">
+
+                <div class="heart-icon">
+                    ♡
+                </div>
+
+
+                <h1>
+                    A Few Questions For You
+                </h1>
+
+
+                <p class="subtitle">
+                    Take your time.
+                    I really want to know your answers.
+                </p>
+
+
+
+                <!--
+                    IMPORTANT:
+                    Replace YOUR_FORM_ID with your
+                    real Formspree form ID.
+                -->
+
+                <form
+                    id="love-form"
+                    action="https://formspree.io/f/xzepeeor"
+                    method="POST"
+                >
+
+
+                    <!-- Hidden subject -->
+
+                    <input
+                        type="hidden"
+                        name="_subject"
+                        value="💗 Someone completed your love questionnaire!"
+                    >
+
+
+
+                    <!-- Question 1 -->
+
+                    <div class="question">
+
+                        <label for="thoughts">
+
+                            How much did u think about us today?
+
+                        </label>
+
+
+                        <textarea
+                            id="thoughts"
+                            name="thoughts"
+                            placeholder="Tell me honestly... 💭"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+
+                    <!-- Question 2 -->
+
+                    <div class="question">
+
+                        <label for="dream">
+
+                            What was the last dream u had about me?
+
+                        </label>
+
+
+                        <textarea
+                            id="dream"
+                            name="dream"
+                            placeholder="Tell me about it... 🌙"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+
+                    <!-- Question 3 -->
+
+                    <div class="question">
+
+                        <label for="feeling">
+
+                            What is the strongest feeling u experience when you're with me?
+
+                        </label>
+
+
+                        <textarea
+                            id="feeling"
+                            name="feeling"
+                            placeholder="What do you feel when we're together? 💗"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+
+                    <!-- Question 4 -->
+
+                    <div class="question">
+
+                        <label for="better">
+
+                            How can I be a better gf for u?
+
+                        </label>
+
+
+                        <textarea
+                            id="better"
+                            name="better"
+                            placeholder="You can tell me anything... 🫶"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+
+                    <!-- Submit -->
+
+                    <button
+                        id="submit-button"
+                        class="submit-button"
+                        type="submit"
+                    >
+                        Send My Answers 💌
+                    </button>
+
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+             SCREEN 5
+             FINAL
+             ========================================== -->
+
+        <section
+            id="final-screen"
+            class="screen"
+        >
+
+            <div class="card final-card">
+
+
+                <div class="final-kitty">
+                    😽💋
+                </div>
+
+
+                <h1>
+                    Thank u for taking the time! 💗
+                </h1>
+
+
+                <p class="final-message">
+
+                    U have officially won a
+
+                    <strong>
+                        BIG KISS!
+                    </strong>
+
+                    💋💋💋
+
+                </p>
+
+
+                <div class="kiss-message">
+
+                    😽💋
+                    😽💋
+                    😽💋
+
+                </div>
+
+
+                <p class="tiny-message">
+
+                    This kiss is non-refundable.
+
+                </p>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ==========================================
+         ANIMATION CONTAINERS
+         ========================================== -->
+
+    <div
+        id="confetti-container"
+    ></div>
+
+
+    <div
+        id="kiss-container"
+    ></div>
+
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```
